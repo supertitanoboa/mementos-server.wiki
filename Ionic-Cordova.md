@@ -1,1 +1,0 @@
-Add any information on using Ionic/Cordova
