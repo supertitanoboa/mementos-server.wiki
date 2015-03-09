@@ -1,4 +1,4 @@
-# API Endpoints - Mementos
+# Auth Endpoints - Login
 
 ### /auth/login
 
