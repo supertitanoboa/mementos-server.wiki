@@ -1,1 +1,1 @@
-Welcome to the mementos wiki!
+Welcome to the mementos-server wiki!
